@@ -1,591 +1,541 @@
 [
   {
+    "ticker": "AXTI",
+    "best_grade": "S",
+    "best_score": 5,
+    "avg_score": 1.8,
+    "total_score": 69,
+    "mention_count": 39,
+    "burst_7d": 5,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2129442822977958041"
+  },
+  {
     "ticker": "TSM",
     "best_grade": "S",
     "best_score": 5,
     "avg_score": 1.9,
-    "total_score": 60,
-    "mention_count": 31,
-    "burst_7d": 8,
+    "total_score": 58,
+    "mention_count": 30,
+    "burst_7d": 6,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2110645575469461611"
   },
   {
-    "ticker": "KLA",
+    "ticker": "MRVL",
     "best_grade": "S",
     "best_score": 5,
-    "avg_score": 5.0,
-    "total_score": 5,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2051099481693954525"
-  },
-  {
-    "ticker": "VELO",
-    "best_grade": "S",
-    "best_score": 5,
-    "avg_score": 5.0,
-    "total_score": 5,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040428338213507531"
-  },
-  {
-    "ticker": "AAOI",
-    "best_grade": "S",
-    "best_score": 5,
-    "avg_score": 1.7,
-    "total_score": 153,
-    "mention_count": 91,
-    "burst_7d": 24,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2039635527402664030"
-  },
-  {
-    "ticker": "COHR",
-    "best_grade": "A",
-    "best_score": 4,
     "avg_score": 1.6,
-    "total_score": 84,
-    "mention_count": 53,
-    "burst_7d": 12,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2127481022694736237"
+    "total_score": 62,
+    "mention_count": 40,
+    "burst_7d": 8,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2094353950040592854"
   },
   {
-    "ticker": "LITE",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 1.6,
-    "total_score": 186,
-    "mention_count": 116,
-    "burst_7d": 21,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2127481022694736237"
+    "ticker": "SNDK",
+    "best_grade": "S",
+    "best_score": 5,
+    "avg_score": 2.1,
+    "total_score": 100,
+    "mention_count": 47,
+    "burst_7d": 7,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2092789800428622128"
   },
   {
     "ticker": "NVDA",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 2.1,
-    "total_score": 244,
-    "mention_count": 117,
+    "best_grade": "S",
+    "best_score": 5,
+    "avg_score": 2.3,
+    "total_score": 342,
+    "mention_count": 150,
     "burst_7d": 26,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2127481022694736237"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2092718416683819292"
   },
   {
-    "ticker": "SIVE",
+    "ticker": "MU",
+    "best_grade": "S",
+    "best_score": 5,
+    "avg_score": 1.9,
+    "total_score": 122,
+    "mention_count": 64,
+    "burst_7d": 7,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2089183484556480536"
+  },
+  {
+    "ticker": "AEVA",
+    "best_grade": "S",
+    "best_score": 5,
+    "avg_score": 1.7,
+    "total_score": 19,
+    "mention_count": 11,
+    "burst_7d": 3,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2073044119287722024"
+  },
+  {
+    "ticker": "LPK",
+    "best_grade": "S",
+    "best_score": 5,
+    "avg_score": 2.4,
+    "total_score": 17,
+    "mention_count": 7,
+    "burst_7d": 2,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2072986020640076052"
+  },
+  {
+    "ticker": "ANT",
     "best_grade": "A",
     "best_score": 4,
-    "avg_score": 1.6,
-    "total_score": 202,
-    "mention_count": 125,
-    "burst_7d": 27,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2127481022694736237"
+    "avg_score": 2.3,
+    "total_score": 34,
+    "mention_count": 15,
+    "burst_7d": 7,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2127526217817727056"
   },
   {
     "ticker": "JBL",
     "best_grade": "A",
     "best_score": 4,
-    "avg_score": 1.4,
-    "total_score": 47,
-    "mention_count": 33,
+    "avg_score": 1.8,
+    "total_score": 55,
+    "mention_count": 31,
+    "burst_7d": 5,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2127512596471562497"
+  },
+  {
+    "ticker": "AMZN",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 1.9,
+    "total_score": 81,
+    "mention_count": 43,
     "burst_7d": 10,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2127512596471562497"
+  },
+  {
+    "ticker": "SIVE",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 1.9,
+    "total_score": 205,
+    "mention_count": 106,
+    "burst_7d": 14,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2127512596471562497"
+  },
+  {
+    "ticker": "LITE",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 1.8,
+    "total_score": 194,
+    "mention_count": 109,
+    "burst_7d": 13,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2127481022694736237"
   },
   {
     "ticker": "AVGO",
     "best_grade": "A",
     "best_score": 4,
-    "avg_score": 1.6,
-    "total_score": 57,
-    "mention_count": 36,
-    "burst_7d": 12,
+    "avg_score": 1.9,
+    "total_score": 55,
+    "mention_count": 29,
+    "burst_7d": 9,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2127481022694736237"
+  },
+  {
+    "ticker": "COHR",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 1.9,
+    "total_score": 90,
+    "mention_count": 48,
+    "burst_7d": 8,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2127481022694736237"
   },
   {
     "ticker": "AAPL",
     "best_grade": "A",
     "best_score": 4,
-    "avg_score": 1.4,
-    "total_score": 26,
-    "mention_count": 19,
-    "burst_7d": 8,
+    "avg_score": 1.5,
+    "total_score": 23,
+    "mention_count": 15,
+    "burst_7d": 3,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2126470123901088164"
-  },
-  {
-    "ticker": "ANT",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 2.1,
-    "total_score": 27,
-    "mention_count": 13,
-    "burst_7d": 7,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2126378481714168280"
-  },
-  {
-    "ticker": "SNDK",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 1.9,
-    "total_score": 52,
-    "mention_count": 27,
-    "burst_7d": 5,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2125311224242164185"
   },
   {
     "ticker": "SOI",
     "best_grade": "A",
     "best_score": 4,
     "avg_score": 1.9,
-    "total_score": 87,
-    "mention_count": 46,
-    "burst_7d": 12,
+    "total_score": 39,
+    "mention_count": 21,
+    "burst_7d": 5,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2123335230870392843"
   },
   {
-    "ticker": "AMZN",
+    "ticker": "AAOI",
     "best_grade": "A",
     "best_score": 4,
-    "avg_score": 1.7,
-    "total_score": 49,
-    "mention_count": 29,
-    "burst_7d": 6,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2122660925488718046"
+    "avg_score": 1.9,
+    "total_score": 177,
+    "mention_count": 95,
+    "burst_7d": 14,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2122814062329471182"
   },
   {
     "ticker": "AMD",
     "best_grade": "A",
     "best_score": 4,
-    "avg_score": 1.5,
-    "total_score": 48,
-    "mention_count": 32,
-    "burst_7d": 13,
+    "avg_score": 1.7,
+    "total_score": 76,
+    "mention_count": 45,
+    "burst_7d": 9,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2122306534772519308"
   },
   {
     "ticker": "NBIS",
     "best_grade": "A",
     "best_score": 4,
-    "avg_score": 2.0,
-    "total_score": 82,
-    "mention_count": 42,
-    "burst_7d": 9,
+    "avg_score": 1.7,
+    "total_score": 116,
+    "mention_count": 68,
+    "burst_7d": 8,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2120575364238094682"
   },
   {
     "ticker": "POET",
     "best_grade": "A",
     "best_score": 4,
-    "avg_score": 1.7,
+    "avg_score": 2.0,
     "total_score": 45,
-    "mention_count": 27,
-    "burst_7d": 9,
+    "mention_count": 22,
+    "burst_7d": 5,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2117539121434591711"
   },
   {
     "ticker": "ESMT",
     "best_grade": "A",
     "best_score": 4,
-    "avg_score": 2.8,
-    "total_score": 11,
-    "mention_count": 4,
+    "avg_score": 3.1,
+    "total_score": 22,
+    "mention_count": 7,
     "burst_7d": 3,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2117493886100918684"
   },
   {
-    "ticker": "XFAB",
+    "ticker": "BE",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 2.1,
+    "total_score": 29,
+    "mention_count": 14,
+    "burst_7d": 4,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2099659874892386678"
+  },
+  {
+    "ticker": "CRWV",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 1.9,
+    "total_score": 43,
+    "mention_count": 23,
+    "burst_7d": 4,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2099659874892386678"
+  },
+  {
+    "ticker": "DRAM",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 1.8,
+    "total_score": 9,
+    "mention_count": 5,
+    "burst_7d": 3,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2099659874892386678"
+  },
+  {
+    "ticker": "CRWD",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 2.0,
+    "total_score": 10,
+    "mention_count": 5,
+    "burst_7d": 3,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2099659874892386678"
+  },
+  {
+    "ticker": "SKHY",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 2.1,
+    "total_score": 66,
+    "mention_count": 31,
+    "burst_7d": 7,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2099659874892386678"
+  },
+  {
+    "ticker": "INTC",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 1.7,
+    "total_score": 45,
+    "mention_count": 27,
+    "burst_7d": 5,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2099659874892386678"
+  },
+  {
+    "ticker": "COST",
     "best_grade": "A",
     "best_score": 4,
     "avg_score": 4.0,
     "total_score": 4,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2071763387948859506"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2097348486635368686"
   },
   {
-    "ticker": "CBRS",
+    "ticker": "SPCX",
     "best_grade": "A",
     "best_score": 4,
     "avg_score": 2.0,
-    "total_score": 6,
-    "mention_count": 3,
+    "total_score": 88,
+    "mention_count": 43,
+    "burst_7d": 7,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2096149203278037407"
+  },
+  {
+    "ticker": "LYC",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 4.0,
+    "total_score": 4,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2095802636876619928"
+  },
+  {
+    "ticker": "AEHR",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 1.7,
+    "total_score": 22,
+    "mention_count": 13,
+    "burst_7d": 2,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2087505570941239683"
+  },
+  {
+    "ticker": "MTSI",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 1.8,
+    "total_score": 25,
+    "mention_count": 14,
+    "burst_7d": 7,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2085603590903902621"
+  },
+  {
+    "ticker": "RDDT",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 2.1,
+    "total_score": 25,
+    "mention_count": 12,
+    "burst_7d": 4,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2083225872207937687"
+  },
+  {
+    "ticker": "CMXT",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 2.5,
+    "total_score": 5,
+    "mention_count": 2,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2081579593815978273"
+  },
+  {
+    "ticker": "SKHYV",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 4.0,
+    "total_score": 4,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2075611260771852590"
+  },
+  {
+    "ticker": "CCXI",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 2.2,
+    "total_score": 58,
+    "mention_count": 26,
+    "burst_7d": 11,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2072913865458004014"
+  },
+  {
+    "ticker": "META",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 1.9,
+    "total_score": 78,
+    "mention_count": 41,
+    "burst_7d": 14,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2072726120706007465"
+  },
+  {
+    "ticker": "ALAB",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 1.8,
+    "total_score": 7,
+    "mention_count": 4,
     "burst_7d": 1,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2071763387948859506"
   },
   {
-    "ticker": "GFS",
+    "ticker": "XFAB",
     "best_grade": "A",
     "best_score": 4,
-    "avg_score": 1.4,
-    "total_score": 30,
-    "mention_count": 22,
-    "burst_7d": 10,
+    "avg_score": 2.7,
+    "total_score": 19,
+    "mention_count": 7,
+    "burst_7d": 2,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2071763387948859506"
   },
   {
     "ticker": "RPI",
     "best_grade": "A",
     "best_score": 4,
-    "avg_score": 2.2,
-    "total_score": 44,
-    "mention_count": 20,
-    "burst_7d": 9,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2071763387948859506"
-  },
-  {
-    "ticker": "AXTI",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 1.9,
-    "total_score": 116,
-    "mention_count": 60,
-    "burst_7d": 16,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2071763387948859506"
-  },
-  {
-    "ticker": "RDDT",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 2.3,
-    "total_score": 41,
-    "mention_count": 18,
-    "burst_7d": 5,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2071763387948859506"
-  },
-  {
-    "ticker": "ALAB",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 2.5,
-    "total_score": 5,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2071763387948859506"
-  },
-  {
-    "ticker": "JPM",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 4.0,
-    "total_score": 4,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2049905588197568560"
-  },
-  {
-    "ticker": "IBKR",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 2.5,
-    "total_score": 10,
-    "mention_count": 4,
-    "burst_7d": 4,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2049288233583006018"
-  },
-  {
-    "ticker": "ARM",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 1.9,
-    "total_score": 25,
-    "mention_count": 13,
-    "burst_7d": 7,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2047054864040308895"
-  },
-  {
-    "ticker": "MRVL",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 1.6,
-    "total_score": 106,
-    "mention_count": 68,
-    "burst_7d": 18,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046918449168085183"
-  },
-  {
-    "ticker": "HPS",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 2.6,
-    "total_score": 29,
-    "mention_count": 11,
-    "burst_7d": 5,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046434201428492317"
-  },
-  {
-    "ticker": "CAR",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 2.5,
-    "total_score": 5,
-    "mention_count": 2,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046396643009040624"
-  },
-  {
-    "ticker": "HIMS",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 2.4,
-    "total_score": 17,
+    "avg_score": 2.0,
+    "total_score": 14,
     "mention_count": 7,
+    "burst_7d": 3,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2071763387948859506"
+  },
+  {
+    "ticker": "GFS",
+    "best_grade": "A",
+    "best_score": 4,
+    "avg_score": 1.5,
+    "total_score": 33,
+    "mention_count": 22,
     "burst_7d": 4,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046282147036909941"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2071763387948859506"
   },
   {
-    "ticker": "MTSI",
+    "ticker": "CBRS",
     "best_grade": "A",
     "best_score": 4,
-    "avg_score": 1.4,
-    "total_score": 28,
-    "mention_count": 20,
-    "burst_7d": 8,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046003874553901188"
+    "avg_score": 1.7,
+    "total_score": 12,
+    "mention_count": 7,
+    "burst_7d": 3,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2071763387948859506"
   },
   {
-    "ticker": "MSFT",
+    "ticker": "ALRIB",
     "best_grade": "A",
     "best_score": 4,
-    "avg_score": 1.6,
-    "total_score": 67,
-    "mention_count": 41,
-    "burst_7d": 12,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046003874553901188"
+    "avg_score": 2.0,
+    "total_score": 8,
+    "mention_count": 4,
+    "burst_7d": 2,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2066535221554733278"
   },
   {
     "ticker": "IQE",
     "best_grade": "A",
     "best_score": 4,
     "avg_score": 1.7,
-    "total_score": 58,
-    "mention_count": 35,
-    "burst_7d": 14,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046003874553901188"
-  },
-  {
-    "ticker": "ALRIB",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 1.6,
-    "total_score": 32,
-    "mention_count": 20,
-    "burst_7d": 12,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046003874553901188"
-  },
-  {
-    "ticker": "TSEM",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 1.4,
-    "total_score": 43,
-    "mention_count": 31,
-    "burst_7d": 8,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046003874553901188"
-  },
-  {
-    "ticker": "GOOGL",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 1.8,
-    "total_score": 67,
-    "mention_count": 38,
-    "burst_7d": 9,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046003874553901188"
-  },
-  {
-    "ticker": "LWLG",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 1.7,
-    "total_score": 12,
-    "mention_count": 7,
+    "total_score": 27,
+    "mention_count": 16,
     "burst_7d": 4,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046003874553901188"
-  },
-  {
-    "ticker": "HOOD",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 1.8,
-    "total_score": 25,
-    "mention_count": 14,
-    "burst_7d": 4,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2044916474008191162"
-  },
-  {
-    "ticker": "AEHR",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 1.5,
-    "total_score": 55,
-    "mention_count": 36,
-    "burst_7d": 13,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2044794468193476955"
-  },
-  {
-    "ticker": "BIRD",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 2.7,
-    "total_score": 8,
-    "mention_count": 3,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2044449732672847928"
-  },
-  {
-    "ticker": "PLTR",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 4.0,
-    "total_score": 4,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2042650459257868461"
-  },
-  {
-    "ticker": "MSR",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 4.0,
-    "total_score": 4,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040504686349090986"
-  },
-  {
-    "ticker": "CRCL",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 1.6,
-    "total_score": 14,
-    "mention_count": 9,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040469708739375399"
-  },
-  {
-    "ticker": "SPY",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 2.6,
-    "total_score": 18,
-    "mention_count": 7,
-    "burst_7d": 4,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2037229863690781141"
-  },
-  {
-    "ticker": "VCX",
-    "best_grade": "A",
-    "best_score": 4,
-    "avg_score": 3.2,
-    "total_score": 19,
-    "mention_count": 6,
-    "burst_7d": 6,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2037189444131054021"
-  },
-  {
-    "ticker": "CRWV",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 1.9,
-    "total_score": 28,
-    "mention_count": 15,
-    "burst_7d": 4,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2126973178006347908"
-  },
-  {
-    "ticker": "IREN",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 1.8,
-    "total_score": 50,
-    "mention_count": 28,
-    "burst_7d": 5,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2126973178006347908"
-  },
-  {
-    "ticker": "MU",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 2.0,
-    "total_score": 59,
-    "mention_count": 30,
-    "burst_7d": 6,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2126362821621690751"
-  },
-  {
-    "ticker": "SKHY",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 2.0,
-    "total_score": 20,
-    "mention_count": 10,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2126362821621690751"
-  },
-  {
-    "ticker": "BE",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 1.8,
-    "total_score": 9,
-    "mention_count": 5,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2125751437833756715"
-  },
-  {
-    "ticker": "SPCX",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 1.8,
-    "total_score": 32,
-    "mention_count": 18,
-    "burst_7d": 7,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2123851594811011470"
-  },
-  {
-    "ticker": "META",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 1.6,
-    "total_score": 49,
-    "mention_count": 30,
-    "burst_7d": 11,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2123488317425820130"
-  },
-  {
-    "ticker": "MOD",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 3.0,
-    "total_score": 3,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2121221289440665737"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2066535221554733278"
   },
   {
     "ticker": "TSLA",
     "best_grade": "B",
     "best_score": 3,
-    "avg_score": 2.1,
-    "total_score": 19,
-    "mention_count": 9,
+    "avg_score": 2.3,
+    "total_score": 60,
+    "mention_count": 26,
+    "burst_7d": 8,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2128711898699059205"
+  },
+  {
+    "ticker": "IREN",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 1.5,
+    "total_score": 47,
+    "mention_count": 32,
+    "burst_7d": 4,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2126973178006347908"
+  },
+  {
+    "ticker": "MSFT",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 1.8,
+    "total_score": 32,
+    "mention_count": 18,
+    "burst_7d": 4,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2125976593076252865"
+  },
+  {
+    "ticker": "GOOGL",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 1.9,
+    "total_score": 81,
+    "mention_count": 43,
+    "burst_7d": 6,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2125058643154632845"
+  },
+  {
+    "ticker": "HOOD",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 1.7,
+    "total_score": 17,
+    "mention_count": 10,
     "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2120658071274013137"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2123805601411277149"
+  },
+  {
+    "ticker": "ARM",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 1.2,
+    "total_score": 10,
+    "mention_count": 8,
+    "burst_7d": 3,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2123565807653552458"
+  },
+  {
+    "ticker": "MOD",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 2.0,
+    "total_score": 4,
+    "mention_count": 2,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2121221289440665737"
   },
   {
     "ticker": "SMTC",
     "best_grade": "B",
     "best_score": 3,
-    "avg_score": 1.3,
-    "total_score": 12,
-    "mention_count": 9,
-    "burst_7d": 2,
+    "avg_score": 1.6,
+    "total_score": 19,
+    "mention_count": 12,
+    "burst_7d": 3,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2120523420639408175"
   },
   {
     "ticker": "AMBA",
     "best_grade": "B",
     "best_score": 3,
-    "avg_score": 2.0,
-    "total_score": 6,
-    "mention_count": 3,
+    "avg_score": 2.5,
+    "total_score": 5,
+    "mention_count": 2,
     "burst_7d": 1,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2120523420639408175"
   },
@@ -598,16 +548,6 @@
     "mention_count": 1,
     "burst_7d": 1,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2118446295274901803"
-  },
-  {
-    "ticker": "INTC",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 1.5,
-    "total_score": 34,
-    "mention_count": 22,
-    "burst_7d": 10,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2118049698733064433"
   },
   {
     "ticker": "DUOL",
@@ -623,20 +563,20 @@
     "ticker": "AMKR",
     "best_grade": "B",
     "best_score": 3,
-    "avg_score": 1.3,
-    "total_score": 8,
-    "mention_count": 6,
-    "burst_7d": 2,
+    "avg_score": 1.8,
+    "total_score": 9,
+    "mention_count": 5,
+    "burst_7d": 1,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2113094859439690104"
   },
   {
     "ticker": "SMCI",
     "best_grade": "B",
     "best_score": 3,
-    "avg_score": 3.0,
-    "total_score": 3,
-    "mention_count": 1,
-    "burst_7d": 1,
+    "avg_score": 2.8,
+    "total_score": 14,
+    "mention_count": 5,
+    "burst_7d": 3,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2112684521174999529"
   },
   {
@@ -650,6 +590,16 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2103490181525631382"
   },
   {
+    "ticker": "SPY",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 2.5,
+    "total_score": 5,
+    "mention_count": 2,
+    "burst_7d": 2,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2103490181525631382"
+  },
+  {
     "ticker": "AKAM",
     "best_grade": "B",
     "best_score": 3,
@@ -660,224 +610,364 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2103232350348001701"
   },
   {
-    "ticker": "PLPC",
+    "ticker": "UPWK",
     "best_grade": "B",
     "best_score": 3,
-    "avg_score": 1.7,
-    "total_score": 5,
-    "mention_count": 3,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2051796147031949708"
+    "avg_score": 3.0,
+    "total_score": 3,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2102391630515110126"
   },
   {
-    "ticker": "AMSC",
+    "ticker": "PYPL",
     "best_grade": "B",
     "best_score": 3,
-    "avg_score": 2.0,
-    "total_score": 8,
-    "mention_count": 4,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2051796147031949708"
+    "avg_score": 3.0,
+    "total_score": 3,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2102391630515110126"
   },
   {
-    "ticker": "EWY",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 1.4,
-    "total_score": 13,
-    "mention_count": 9,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2051698843197247930"
-  },
-  {
-    "ticker": "ASX",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 1.7,
-    "total_score": 10,
-    "mention_count": 6,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2051472715165704657"
-  },
-  {
-    "ticker": "LPK",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 1.7,
-    "total_score": 31,
-    "mention_count": 18,
-    "burst_7d": 9,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2051202378058346567"
-  },
-  {
-    "ticker": "TOWA",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 2.0,
-    "total_score": 6,
-    "mention_count": 3,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2050031111103984072"
-  },
-  {
-    "ticker": "LPKFF",
+    "ticker": "PSMC",
     "best_grade": "B",
     "best_score": 3,
     "avg_score": 2.5,
     "total_score": 5,
     "mention_count": 2,
     "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2049876593674440706"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2100530507549425704"
   },
   {
-    "ticker": "SIMO",
+    "ticker": "BWET",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 3.0,
+    "total_score": 3,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2098470900823916940"
+  },
+  {
+    "ticker": "NIKE",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 2.0,
+    "total_score": 4,
+    "mention_count": 2,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2097601244898775465"
+  },
+  {
+    "ticker": "LAPTO",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 3.0,
+    "total_score": 3,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2097005818302607682"
+  },
+  {
+    "ticker": "BRK",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 3.0,
+    "total_score": 3,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2096933313785242098"
+  },
+  {
+    "ticker": "DELL",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 2.3,
+    "total_score": 7,
+    "mention_count": 3,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2095565402223038651"
+  },
+  {
+    "ticker": "AA",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 3.0,
+    "total_score": 3,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2094854529967862140"
+  },
+  {
+    "ticker": "GPRO",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 3.0,
+    "total_score": 3,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2094786201605808566"
+  },
+  {
+    "ticker": "QQQ",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 2.0,
+    "total_score": 6,
+    "mention_count": 3,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2094516012557427002"
+  },
+  {
+    "ticker": "EWY",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 1.5,
+    "total_score": 20,
+    "mention_count": 13,
+    "burst_7d": 5,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2094129989071536351"
+  },
+  {
+    "ticker": "KLIC",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 3.0,
+    "total_score": 3,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2093712497949950242"
+  },
+  {
+    "ticker": "XPEV",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 3.0,
+    "total_score": 6,
+    "mention_count": 2,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2091851831718879660"
+  },
+  {
+    "ticker": "RKLB",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 1.9,
+    "total_score": 23,
+    "mention_count": 12,
+    "burst_7d": 3,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2091177173789069797"
+  },
+  {
+    "ticker": "ONDS",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 3.0,
+    "total_score": 3,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2088181416148562017"
+  },
+  {
+    "ticker": "UMAC",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 3.0,
+    "total_score": 3,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2088181416148562017"
+  },
+  {
+    "ticker": "RCAT",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 3.0,
+    "total_score": 3,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2088181416148562017"
+  },
+  {
+    "ticker": "ORCL",
     "best_grade": "B",
     "best_score": 3,
     "avg_score": 1.7,
-    "total_score": 5,
-    "mention_count": 3,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2049564617215795571"
+    "total_score": 10,
+    "mention_count": 6,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2087867722784805170"
+  },
+  {
+    "ticker": "SIVEF",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 1.8,
+    "total_score": 9,
+    "mention_count": 5,
+    "burst_7d": 3,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2087271842696593764"
   },
   {
     "ticker": "NVTS",
     "best_grade": "B",
     "best_score": 3,
-    "avg_score": 2.0,
-    "total_score": 4,
-    "mention_count": 2,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2047086440757309492"
-  },
-  {
-    "ticker": "TTD",
-    "best_grade": "B",
-    "best_score": 3,
     "avg_score": 3.0,
     "total_score": 3,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046296091461869737"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2083106805949878330"
   },
   {
-    "ticker": "GLW",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 1.4,
-    "total_score": 7,
-    "mention_count": 5,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046173276473614388"
-  },
-  {
-    "ticker": "NVO",
+    "ticker": "POWI",
     "best_grade": "B",
     "best_score": 3,
     "avg_score": 3.0,
     "total_score": 6,
     "mention_count": 2,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2045196575010587104"
-  },
-  {
-    "ticker": "FN",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 1.2,
-    "total_score": 13,
-    "mention_count": 11,
-    "burst_7d": 4,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2044954792381030506"
-  },
-  {
-    "ticker": "VIRT",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 3.0,
-    "total_score": 3,
-    "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043326734565863534"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2083106805949878330"
   },
   {
-    "ticker": "BKKT",
+    "ticker": "SHAZ",
     "best_grade": "B",
     "best_score": 3,
-    "avg_score": 1.5,
-    "total_score": 6,
-    "mention_count": 4,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043315043455176826"
-  },
-  {
-    "ticker": "POWL",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 1.4,
-    "total_score": 7,
-    "mention_count": 5,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2042345236354265271"
-  },
-  {
-    "ticker": "ALM",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 3.0,
-    "total_score": 3,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040500149877891563"
-  },
-  {
-    "ticker": "NKE",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 2.0,
-    "total_score": 4,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2039370303302963209"
-  },
-  {
-    "ticker": "MP",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 2.0,
+    "avg_score": 1.3,
     "total_score": 8,
-    "mention_count": 4,
+    "mention_count": 6,
     "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2038817828275642424"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2082740477795745942"
   },
   {
-    "ticker": "USAR",
-    "best_grade": "B",
-    "best_score": 3,
-    "avg_score": 3.0,
-    "total_score": 6,
-    "mention_count": 2,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2038817828275642424"
-  },
-  {
-    "ticker": "LMT",
+    "ticker": "FORM",
     "best_grade": "B",
     "best_score": 3,
     "avg_score": 2.0,
     "total_score": 6,
     "mention_count": 3,
     "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2037212648643977679"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2082720873908494456"
   },
   {
-    "ticker": "CVX",
+    "ticker": "QCOM",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 1.3,
+    "total_score": 8,
+    "mention_count": 6,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2077753660592033828"
+  },
+  {
+    "ticker": "ASTS",
     "best_grade": "B",
     "best_score": 3,
     "avg_score": 1.5,
-    "total_score": 6,
-    "mention_count": 4,
+    "total_score": 12,
+    "mention_count": 8,
     "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2037212648643977679"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2074838397341065516"
+  },
+  {
+    "ticker": "WULF",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 1.7,
+    "total_score": 5,
+    "mention_count": 3,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2074109998544846954"
+  },
+  {
+    "ticker": "SILEX",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 3.0,
+    "total_score": 3,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2074063175293809150"
+  },
+  {
+    "ticker": "SIMO",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 1.8,
+    "total_score": 7,
+    "mention_count": 4,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2073793206408667392"
+  },
+  {
+    "ticker": "ASX",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 2.0,
+    "total_score": 4,
+    "mention_count": 2,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2072178393878290789"
+  },
+  {
+    "ticker": "ASML",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 2.0,
+    "total_score": 6,
+    "mention_count": 3,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2071903552608362500"
+  },
+  {
+    "ticker": "SHA",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 2.0,
+    "total_score": 4,
+    "mention_count": 2,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2071164721299112316"
+  },
+  {
+    "ticker": "AOSL",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 3.0,
+    "total_score": 3,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2070304723262210194"
+  },
+  {
+    "ticker": "WEN",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 3.0,
+    "total_score": 9,
+    "mention_count": 3,
+    "burst_7d": 3,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2070189253573890167"
+  },
+  {
+    "ticker": "BABA",
+    "best_grade": "B",
+    "best_score": 3,
+    "avg_score": 3.0,
+    "total_score": 3,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2069938631817699588"
+  },
+  {
+    "ticker": "MXL",
+    "best_grade": "C",
+    "best_score": 2,
+    "avg_score": 1.2,
+    "total_score": 6,
+    "mention_count": 5,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2129570968603656671"
   },
   {
     "ticker": "PANW",
@@ -890,23 +980,13 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2126406828980686901"
   },
   {
-    "ticker": "CRWD",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 1.5,
-    "total_score": 6,
-    "mention_count": 4,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2126406828980686901"
-  },
-  {
     "ticker": "AIXA",
     "best_grade": "C",
     "best_score": 2,
     "avg_score": 2.0,
-    "total_score": 6,
-    "mention_count": 3,
-    "burst_7d": 2,
+    "total_score": 2,
+    "mention_count": 1,
+    "burst_7d": 1,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2126189347481538755"
   },
   {
@@ -920,17 +1000,7 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2125591613426848145"
   },
   {
-    "ticker": "DELL",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 2.0,
-    "total_score": 4,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2125591613426848145"
-  },
-  {
-    "ticker": "UBER",
+    "ticker": "IBM",
     "best_grade": "C",
     "best_score": 2,
     "avg_score": 2.0,
@@ -940,12 +1010,12 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2120866647930187882"
   },
   {
-    "ticker": "IBM",
+    "ticker": "UBER",
     "best_grade": "C",
     "best_score": 2,
-    "avg_score": 2.0,
-    "total_score": 2,
-    "mention_count": 1,
+    "avg_score": 1.5,
+    "total_score": 6,
+    "mention_count": 4,
     "burst_7d": 1,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2120866647930187882"
   },
@@ -960,26 +1030,6 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2120106741090370030"
   },
   {
-    "ticker": "ASTS",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 1.5,
-    "total_score": 6,
-    "mention_count": 4,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2118726497129423273"
-  },
-  {
-    "ticker": "RKLB",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 1.2,
-    "total_score": 12,
-    "mention_count": 10,
-    "burst_7d": 4,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2118726497129423273"
-  },
-  {
     "ticker": "NET",
     "best_grade": "C",
     "best_score": 2,
@@ -988,16 +1038,6 @@
     "mention_count": 1,
     "burst_7d": 1,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2118044688829845703"
-  },
-  {
-    "ticker": "CCXI",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 2.0,
-    "total_score": 4,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2117634458778247210"
   },
   {
     "ticker": "AGLT",
@@ -1020,262 +1060,252 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2113433338522546399"
   },
   {
-    "ticker": "AEVA",
+    "ticker": "ALMU",
     "best_grade": "C",
     "best_score": 2,
-    "avg_score": 1.1,
-    "total_score": 9,
-    "mention_count": 8,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2112429644033245666"
+    "avg_score": 1.5,
+    "total_score": 3,
+    "mention_count": 2,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2095460499769155944"
   },
   {
-    "ticker": "QQQ",
+    "ticker": "YMTC",
     "best_grade": "C",
     "best_score": 2,
     "avg_score": 2.0,
     "total_score": 2,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2103161145934963178"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2090374603264929981"
   },
   {
-    "ticker": "ASML",
+    "ticker": "MRNA",
     "best_grade": "C",
     "best_score": 2,
-    "avg_score": 1.7,
-    "total_score": 12,
-    "mention_count": 7,
+    "avg_score": 2.0,
+    "total_score": 2,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2090374603264929981"
+  },
+  {
+    "ticker": "TSEM",
+    "best_grade": "C",
+    "best_score": 2,
+    "avg_score": 1.2,
+    "total_score": 14,
+    "mention_count": 12,
+    "burst_7d": 3,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2087838176677376186"
+  },
+  {
+    "ticker": "RIOT",
+    "best_grade": "C",
+    "best_score": 2,
+    "avg_score": 1.3,
+    "total_score": 4,
+    "mention_count": 3,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2086988264448409739"
+  },
+  {
+    "ticker": "WWR",
+    "best_grade": "C",
+    "best_score": 2,
+    "avg_score": 2.0,
+    "total_score": 2,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2085823672569467005"
+  },
+  {
+    "ticker": "HREE",
+    "best_grade": "C",
+    "best_score": 2,
+    "avg_score": 2.0,
+    "total_score": 2,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2085823672569467005"
+  },
+  {
+    "ticker": "SRL",
+    "best_grade": "C",
+    "best_score": 2,
+    "avg_score": 2.0,
+    "total_score": 2,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2085823672569467005"
+  },
+  {
+    "ticker": "FEAM",
+    "best_grade": "C",
+    "best_score": 2,
+    "avg_score": 2.0,
+    "total_score": 2,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2085823672569467005"
+  },
+  {
+    "ticker": "VIAV",
+    "best_grade": "C",
+    "best_score": 2,
+    "avg_score": 2.0,
+    "total_score": 2,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2085174977272360987"
+  },
+  {
+    "ticker": "VSH",
+    "best_grade": "C",
+    "best_score": 2,
+    "avg_score": 1.5,
+    "total_score": 3,
+    "mention_count": 2,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2079089592385610023"
+  },
+  {
+    "ticker": "TTMI",
+    "best_grade": "C",
+    "best_score": 2,
+    "avg_score": 2.0,
+    "total_score": 2,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2079089592385610023"
+  },
+  {
+    "ticker": "OUST",
+    "best_grade": "C",
+    "best_score": 2,
+    "avg_score": 2.0,
+    "total_score": 2,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2074581698604593367"
+  },
+  {
+    "ticker": "CRVW",
+    "best_grade": "C",
+    "best_score": 2,
+    "avg_score": 2.0,
+    "total_score": 2,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2074568161299771394"
+  },
+  {
+    "ticker": "DASH",
+    "best_grade": "C",
+    "best_score": 2,
+    "avg_score": 2.0,
+    "total_score": 2,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2073523410643366242"
+  },
+  {
+    "ticker": "JD",
+    "best_grade": "C",
+    "best_score": 2,
+    "avg_score": 2.0,
+    "total_score": 2,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2073523410643366242"
+  },
+  {
+    "ticker": "MELI",
+    "best_grade": "C",
+    "best_score": 2,
+    "avg_score": 2.0,
+    "total_score": 4,
+    "mention_count": 2,
     "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2102763548715753927"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2073523410643366242"
   },
   {
     "ticker": "HIMX",
     "best_grade": "C",
     "best_score": 2,
     "avg_score": 2.0,
-    "total_score": 4,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2058764325326856414"
-  },
-  {
-    "ticker": "AXT",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 2.0,
     "total_score": 2,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2049985874193195425"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2073467493998555192"
   },
   {
-    "ticker": "TOWCF",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 2.0,
-    "total_score": 2,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2049646205039522009"
-  },
-  {
-    "ticker": "ERIC",
+    "ticker": "GM",
     "best_grade": "C",
     "best_score": 2,
     "avg_score": 1.5,
     "total_score": 3,
     "mention_count": 2,
     "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2049386026460942645"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2071532870859149617"
   },
   {
-    "ticker": "RTX",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 1.7,
-    "total_score": 5,
-    "mention_count": 3,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2049386026460942645"
-  },
-  {
-    "ticker": "UMC",
+    "ticker": "EOS",
     "best_grade": "C",
     "best_score": 2,
     "avg_score": 2.0,
     "total_score": 2,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2045565771234021468"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2071465314794233905"
   },
   {
-    "ticker": "VECO",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 1.5,
-    "total_score": 6,
-    "mention_count": 4,
-    "burst_7d": 4,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2042161215968051652"
-  },
-  {
-    "ticker": "AXIA",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 2.0,
-    "total_score": 2,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2041889308416839808"
-  },
-  {
-    "ticker": "ORCL",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 1.4,
-    "total_score": 7,
-    "mention_count": 5,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2041168871168545115"
-  },
-  {
-    "ticker": "ASE",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 1.5,
-    "total_score": 3,
-    "mention_count": 2,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040842953883840770"
-  },
-  {
-    "ticker": "KEYS",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 1.2,
-    "total_score": 6,
-    "mention_count": 5,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040842953883840770"
-  },
-  {
-    "ticker": "FORM",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 1.2,
-    "total_score": 6,
-    "mention_count": 5,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040842953883840770"
-  },
-  {
-    "ticker": "ATEYY",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 1.3,
-    "total_score": 4,
-    "mention_count": 3,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040842953883840770"
-  },
-  {
-    "ticker": "DRAM",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 1.3,
-    "total_score": 4,
-    "mention_count": 3,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2039894556871913726"
-  },
-  {
-    "ticker": "WDC",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 2.0,
-    "total_score": 2,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2039894556871913726"
-  },
-  {
-    "ticker": "LASR",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 1.2,
-    "total_score": 5,
-    "mention_count": 4,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2038785650632397005"
-  },
-  {
-    "ticker": "TEM",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 2.0,
-    "total_score": 2,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2038281177124245842"
-  },
-  {
-    "ticker": "PINS",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 2.0,
-    "total_score": 2,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2037320624746729756"
-  },
-  {
-    "ticker": "SNAP",
-    "best_grade": "C",
-    "best_score": 2,
-    "avg_score": 1.5,
-    "total_score": 3,
-    "mention_count": 2,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2037320624746729756"
-  },
-  {
-    "ticker": "WULF",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2123116246183088517"
-  },
-  {
-    "ticker": "RIOT",
+    "ticker": "BTC",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2123116246183088517"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2128990047374565635"
   },
   {
-    "ticker": "CMXT",
+    "ticker": "MSTR",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 2,
+    "mention_count": 2,
+    "burst_7d": 2,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2128990047374565635"
+  },
+  {
+    "ticker": "GLW",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 5,
+    "mention_count": 5,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2127766265729294597"
+  },
+  {
+    "ticker": "TXN",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2122628849657954454"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2127766265729294597"
   },
   {
     "ticker": "TE",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
+    "total_score": 3,
+    "mention_count": 3,
     "burst_7d": 1,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2122428876748206564"
   },
@@ -1290,7 +1320,7 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2121182068558446730"
   },
   {
-    "ticker": "QCOM",
+    "ticker": "APLD",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
@@ -1300,17 +1330,7 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2119458038260318634"
   },
   {
-    "ticker": "APLD",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2119458038260318634"
-  },
-  {
-    "ticker": "LUNR",
+    "ticker": "LMT",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
@@ -1330,6 +1350,16 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2119287752730738722"
   },
   {
+    "ticker": "FLY",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2119287752730738722"
+  },
+  {
     "ticker": "VOYG",
     "best_grade": "C",
     "best_score": 1,
@@ -1340,22 +1370,22 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2119287752730738722"
   },
   {
-    "ticker": "FLY",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 3,
-    "mention_count": 3,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2119287752730738722"
-  },
-  {
     "ticker": "NOC",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2119287752730738722"
+  },
+  {
+    "ticker": "LUNR",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
     "burst_7d": 1,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2119287752730738722"
   },
@@ -1370,6 +1400,16 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2118035778253283768"
   },
   {
+    "ticker": "CIFR",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 5,
+    "mention_count": 5,
+    "burst_7d": 2,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2118015527440515458"
+  },
+  {
     "ticker": "NOW",
     "best_grade": "C",
     "best_score": 1,
@@ -1380,22 +1420,22 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2118015527440515458"
   },
   {
-    "ticker": "CIFR",
+    "ticker": "FN",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 3,
     "mention_count": 3,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2118015527440515458"
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2117639781572366705"
   },
   {
     "ticker": "CRDO",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
+    "total_score": 3,
+    "mention_count": 3,
     "burst_7d": 1,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2117550199895896490"
   },
@@ -1410,24 +1450,14 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2117220957622255727"
   },
   {
-    "ticker": "ALMU",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2115094150626644115"
-  },
-  {
-    "ticker": "SHAZ",
+    "ticker": "LWLG",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2115094150626644115"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2117220957622255727"
   },
   {
     "ticker": "APPL",
@@ -1440,23 +1470,13 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2113950041207607453"
   },
   {
-    "ticker": "MXL",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2105709782854435274"
-  },
-  {
     "ticker": "STM",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
+    "total_score": 3,
+    "mention_count": 3,
+    "burst_7d": 2,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2105151002760679706"
   },
   {
@@ -1464,8 +1484,8 @@
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
+    "total_score": 2,
+    "mention_count": 2,
     "burst_7d": 1,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2105151002760679706"
   },
@@ -1480,14 +1500,74 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2105151002760679706"
   },
   {
-    "ticker": "CNTB",
+    "ticker": "COIN",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2102256045938852015"
+  },
+  {
+    "ticker": "CIEN",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2100735673561174047"
+  },
+  {
+    "ticker": "LULU",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 2,
+    "mention_count": 2,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2099126746390139042"
+  },
+  {
+    "ticker": "EQR",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2099126746390139042"
+  },
+  {
+    "ticker": "PLTR",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 3,
+    "mention_count": 3,
+    "burst_7d": 2,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2099126746390139042"
+  },
+  {
+    "ticker": "HPS",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 3,
+    "mention_count": 3,
+    "burst_7d": 2,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2096814311306129776"
+  },
+  {
+    "ticker": "GDRZF",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2096814311306129776"
   },
   {
     "ticker": "PRQR",
@@ -1500,7 +1580,7 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
   },
   {
-    "ticker": "INO",
+    "ticker": "RANI",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
@@ -1510,12 +1590,42 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
   },
   {
-    "ticker": "RGTI",
+    "ticker": "GOSS",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
+  },
+  {
+    "ticker": "EOSE",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
+  },
+  {
+    "ticker": "SMR",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
+  },
+  {
+    "ticker": "KYTX",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
     "burst_7d": 1,
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
   },
@@ -1540,7 +1650,7 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
   },
   {
-    "ticker": "SLS",
+    "ticker": "CNTB",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
@@ -1550,27 +1660,7 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
   },
   {
-    "ticker": "RANI",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
-  },
-  {
-    "ticker": "EOSE",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
-  },
-  {
-    "ticker": "QBTS",
+    "ticker": "RGTI",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
@@ -1590,27 +1680,7 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
   },
   {
-    "ticker": "GOSS",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
-  },
-  {
-    "ticker": "SMR",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
-  },
-  {
-    "ticker": "ZVRA",
+    "ticker": "SLS",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
@@ -1640,7 +1710,7 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
   },
   {
-    "ticker": "KYTX",
+    "ticker": "QBTS",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
@@ -1650,674 +1720,314 @@
     "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
   },
   {
-    "ticker": "OSS",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 6,
-    "mention_count": 6,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2058230354063102028"
-  },
-  {
-    "ticker": "GDRZF",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 5,
-    "mention_count": 5,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2058230354063102028"
-  },
-  {
-    "ticker": "VPG",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 7,
-    "mention_count": 7,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2058230354063102028"
-  },
-  {
-    "ticker": "ARBE",
+    "ticker": "INO",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
   },
   {
-    "ticker": "LSCC",
+    "ticker": "ZVRA",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2096605093986787380"
   },
   {
-    "ticker": "KLIC",
+    "ticker": "AMC",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2095851749127188691"
   },
   {
-    "ticker": "HLIT",
+    "ticker": "LCRX",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2095823005595439615"
   },
   {
-    "ticker": "KDK",
+    "ticker": "KLA",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2095823005595439615"
   },
   {
-    "ticker": "ISRG",
+    "ticker": "CORZ",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2095087925822190023"
   },
   {
-    "ticker": "IMSR",
+    "ticker": "KEEL",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2095087925822190023"
   },
   {
-    "ticker": "SERV",
+    "ticker": "CLSK",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 2,
+    "mention_count": 2,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2095087925822190023"
+  },
+  {
+    "ticker": "WYFI",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 2,
+    "mention_count": 2,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2095087925822190023"
+  },
+  {
+    "ticker": "HIVE",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2095087925822190023"
   },
   {
-    "ticker": "HSYDF",
+    "ticker": "BTDR",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2095087925822190023"
   },
   {
-    "ticker": "ATOM",
+    "ticker": "AAP",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2094704372831920324"
   },
   {
-    "ticker": "INDI",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "BSL",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "CTH",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "XPEV",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "AMBQ",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "CGNX",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "OUST",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "RR",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "SYM",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "BAM",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "ACUVI",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "ZBRA",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "CATL",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "AUR",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "KITT",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "ABB",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "NOVT",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "HG",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "ALNT",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "MBLY",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "NEO",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "PDY",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "MKA",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "XBOT",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "MRAM",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "MRLN",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "SHA",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "BOT",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2054335940026573222"
-  },
-  {
-    "ticker": "SIVEF",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 6,
-    "mention_count": 6,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2052059960058814800"
-  },
-  {
-    "ticker": "YSS",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2051566667009073315"
-  },
-  {
-    "ticker": "SLNH",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2049969772251709921"
-  },
-  {
-    "ticker": "ASST",
+    "ticker": "CXMT",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 3,
     "mention_count": 3,
     "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2049969772251709921"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2094704372831920324"
+  },
+  {
+    "ticker": "CAPA",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2094704372831920324"
+  },
+  {
+    "ticker": "HUT",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 2,
+    "mention_count": 2,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2094585395224981709"
+  },
+  {
+    "ticker": "KEYS",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2094298008955535500"
+  },
+  {
+    "ticker": "NVT",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2094027369648681284"
+  },
+  {
+    "ticker": "AAON",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2094027369648681284"
+  },
+  {
+    "ticker": "PRY",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2094027369648681284"
+  },
+  {
+    "ticker": "MTRS",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2094027369648681284"
+  },
+  {
+    "ticker": "IESC",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2094027369648681284"
+  },
+  {
+    "ticker": "JCI",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2094027369648681284"
+  },
+  {
+    "ticker": "LPKF",
+    "best_grade": "C",
+    "best_score": 1,
+    "avg_score": 1.0,
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2093947848580858123"
   },
   {
     "ticker": "AMAT",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2049655082250314014"
+    "total_score": 1,
+    "mention_count": 1,
+    "burst_7d": 1,
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2088850910529323315"
   },
   {
-    "ticker": "LRCX",
+    "ticker": "SHKY",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2049655082250314014"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2088226398708338889"
   },
   {
-    "ticker": "AMSL",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2049655082250314014"
-  },
-  {
-    "ticker": "VIAV",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2049604721766494640"
-  },
-  {
-    "ticker": "CAMT",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2049604721766494640"
-  },
-  {
-    "ticker": "ONTO",
+    "ticker": "TER",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 2,
     "mention_count": 2,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2049604721766494640"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2082230983487803755"
   },
   {
-    "ticker": "ATKR",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2048449289152778686"
-  },
-  {
-    "ticker": "VICR",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 3,
-    "mention_count": 3,
-    "burst_7d": 3,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2048449289152778686"
-  },
-  {
-    "ticker": "KLAC",
+    "ticker": "IQEF",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2048449289152778686"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2079622706572804368"
   },
   {
-    "ticker": "DOW",
+    "ticker": "FDX",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2048449289152778686"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2073867745243127973"
   },
   {
-    "ticker": "LPTH",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 3,
-    "mention_count": 3,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2047520460884353096"
-  },
-  {
-    "ticker": "MOG",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2047520460884353096"
-  },
-  {
-    "ticker": "IBIT",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 3,
-    "mention_count": 3,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2047520460884353096"
-  },
-  {
-    "ticker": "XLU",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2047520460884353096"
-  },
-  {
-    "ticker": "LULU",
+    "ticker": "FORD",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2047395389742174406"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2073867745243127973"
   },
   {
-    "ticker": "CLF",
+    "ticker": "ENS",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2047030798554132901"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2073763512216899825"
   },
   {
-    "ticker": "VSH",
+    "ticker": "BWA",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2047030798554132901"
-  },
-  {
-    "ticker": "SPXC",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2047030798554132901"
-  },
-  {
-    "ticker": "AEIS",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2047030798554132901"
-  },
-  {
-    "ticker": "AZZ",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2047030798554132901"
-  },
-  {
-    "ticker": "VMI",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2047030798554132901"
-  },
-  {
-    "ticker": "TXN",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2047019381637677061"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2073763512216899825"
   },
   {
     "ticker": "VRT",
@@ -2327,7 +2037,7 @@
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2047019381637677061"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2073763512216899825"
   },
   {
     "ticker": "ETN",
@@ -2337,536 +2047,76 @@
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2047019381637677061"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2073763512216899825"
   },
   {
-    "ticker": "LPKK",
+    "ticker": "CRM",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046449839626670369"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2070157835137434015"
   },
   {
-    "ticker": "SHMD",
+    "ticker": "KORU",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046449839626670369"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2069445918114697463"
   },
   {
-    "ticker": "SEIGY",
+    "ticker": "SOXL",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046302180001673341"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2069445918114697463"
   },
   {
-    "ticker": "CDNS",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046302180001673341"
-  },
-  {
-    "ticker": "SNPS",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2046302180001673341"
-  },
-  {
-    "ticker": "TER",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 3,
-    "mention_count": 3,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2044094868079906990"
-  },
-  {
-    "ticker": "EONR",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "BZAI",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "QURE",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "ADUR",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "ASPI",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "VLN",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "ENAFF",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "WATT",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "ALCJ",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "EOS",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 3,
-    "mention_count": 3,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "TRT",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "ENVX",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "HGRAF",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "TMC",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "AL",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "MITK",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "EQR",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "PLAB",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2043096081060504057"
-  },
-  {
-    "ticker": "NEE",
+    "ticker": "FLNC",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2042187668931616964"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2069445918114697463"
   },
   {
-    "ticker": "CEG",
+    "ticker": "TTD",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2042187668931616964"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2067945397923037693"
   },
   {
-    "ticker": "ETH",
+    "ticker": "SNAP",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2041752476542759313"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2067945397923037693"
   },
   {
-    "ticker": "SMH",
+    "ticker": "XLU",
     "best_grade": "C",
     "best_score": 1,
     "avg_score": 1.0,
     "total_score": 1,
     "mention_count": 1,
     "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2041740090691698750"
-  },
-  {
-    "ticker": "BYND",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040674046405419148"
-  },
-  {
-    "ticker": "SOFI",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040674046405419148"
-  },
-  {
-    "ticker": "AMC",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040674046405419148"
-  },
-  {
-    "ticker": "VSAT",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040654858475504075"
-  },
-  {
-    "ticker": "SKPJF",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040654858475504075"
-  },
-  {
-    "ticker": "SGBAF",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040654858475504075"
-  },
-  {
-    "ticker": "GILT",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040654858475504075"
-  },
-  {
-    "ticker": "SAFRY",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040654858475504075"
-  },
-  {
-    "ticker": "NTTYY",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040654858475504075"
-  },
-  {
-    "ticker": "MSTR",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2040023134095471044"
-  },
-  {
-    "ticker": "CSCO",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2039388766083944750"
-  },
-  {
-    "ticker": "ANSS",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2038777289115345200"
-  },
-  {
-    "ticker": "NOK",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2038440978777034988"
-  },
-  {
-    "ticker": "CIEN",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2038436546412769560"
-  },
-  {
-    "ticker": "QLCM",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2038221422808760744"
-  },
-  {
-    "ticker": "LCID",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 2,
-    "mention_count": 2,
-    "burst_7d": 2,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2038109389111062832"
-  },
-  {
-    "ticker": "LNG",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2037944481199358169"
-  },
-  {
-    "ticker": "UVIX",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2037779565066764425"
-  },
-  {
-    "ticker": "GUSH",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2037779565066764425"
-  },
-  {
-    "ticker": "SQQQ",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2037779565066764425"
-  },
-  {
-    "ticker": "FAZ",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2037779565066764425"
-  },
-  {
-    "ticker": "SANM",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2037085574813942094"
-  },
-  {
-    "ticker": "TTMI",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2037085574813942094"
-  },
-  {
-    "ticker": "AIRO",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2037061185263329434"
-  },
-  {
-    "ticker": "AVAV",
-    "best_grade": "C",
-    "best_score": 1,
-    "avg_score": 1.0,
-    "total_score": 1,
-    "mention_count": 1,
-    "burst_7d": 1,
-    "best_tweet_url": "https://x.com/aleabitoreddit/status/2037061185263329434"
+    "best_tweet_url": "https://x.com/aleabitoreddit/status/2067945397923037693"
   }
 ]
